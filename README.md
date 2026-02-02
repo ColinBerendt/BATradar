@@ -2,6 +2,11 @@
 
 BATradar is a real-time drone detection and localization system that combines machine learning-based audio classification with acoustic localization techniques. The system continuously monitors audio input from a microphone array, detects drone presence using a trained neural network, and automatically tries to localize detected drones using Time Difference of Arrival (TDOA) and Direction of Arrival (DOA) methods.
 
+## Authors
+
+**Colin Berendt, Loris Klindworth**  
+University of St.Gallen (HSG)
+
 ## System Overview
 
 BATradar operates in two main modes:
